@@ -232,4 +232,5 @@ Distribuído sob a licença **MIT**. Veja [`package.json`](./package.json) para 
 
 > DevControl Sites Hub — sites e sistemas que impulsionam negócios. 🚀
 #   d e v c o t r o l - s i t e s - h u b  
+ #   d e v c o t r o l - s i t e s - h u b  
  
