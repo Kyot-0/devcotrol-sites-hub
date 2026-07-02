@@ -1,0 +1,25 @@
+{
+  "name": "devcontrol-sites-hub",
+  "version": "1.0.0",
+  "description": "DevControl Sites Hub - Portfolio profissional com dashboard central e variações de sites comerciais construído com Node.js, Express, HTML, CSS e JavaScript puro.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "portfolio",
+    "dashboard",
+    "web-development",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "João Victor",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

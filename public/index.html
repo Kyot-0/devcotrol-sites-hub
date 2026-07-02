@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevControl Sites Hub - Vitrine de sites e sistemas para negócios. Portfólio profissional em Node.js e Express." />
+  <title>DevControl Sites Hub | Portfólio Web</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="page-home">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">DC</span>
+        <span class="brand-name">DevControl <strong>Sites Hub</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="/dashboard" class="btn btn-primary btn-sm">Abrir Dashboard</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="badge">Portfólio Web Full-stack</span>
+          <h1>Sites e sistemas que <span class="grad-text">impulsionam negócios</span></h1>
+          <p class="hero-sub">
+            DevControl Sites Hub é uma vitrine interativa com um dashboard central e múltiplas variações
+            de sites comerciais prontos para uso. Tudo construído com Node.js, Express, HTML, CSS e
+            JavaScript puro — sem frameworks front-end, sem banco de dados.
+          </p>
+          <div class="hero-actions">
+            <a href="/dashboard" class="btn btn-primary">Acessar Dashboard</a>
+            <a href="#modelos" class="btn btn-ghost">Ver Modelos de Sites</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>5</strong><span>Sites Comerciais</span></li>
+            <li><strong>1</strong><span>Dashboard SaaS</span></li>
+            <li><strong>6</strong><span>Rotas Express</span></li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-card-head">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <small>devcontrol://hub</small>
+          </div>
+          <div class="hero-card-body">
+            <div class="hc-line"><span class="hc-key">// portfólio</span></div>
+            <div class="hc-line"><span class="hc-prop">const</span> hub <span class="hc-op">=</span> <span class="hc-str">"DevControl"</span>;</div>
+            <div class="hc-line"><span class="hc-prop">stack</span>: [<span class="hc-str">"Node"</span>, <span class="hc-str">"Express"</span>, <span class="hc-str">"JS"</span>]</div>
+            <div class="hc-line"><span class="hc-prop">sites</span>: <span class="hc-num">5</span> <span class="hc-com">// comerciais</span></div>
+            <div class="hc-line"><span class="hc-prop">dashboard</span>: <span class="hc-bool">true</span></div>
+            <div class="hc-line"><span class="hc-key">await</span> hub.<span class="hc-fn">run</span>();</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Sobre o projeto</span>
+          <h2>Uma vitrine viva de desenvolvimento web</h2>
+          <p>
+            O DevControl Sites Hub nasceu para demonstrar, na prática, como organizar rotas no Express,
+            estruturar páginas estáticas profissionais, criar um dashboard funcional com JavaScript puro
+            e manter uma identidade visual distinta para cada tipo de negócio. Cada site comercial abaixo
+            é uma variação real de template, totalmente navegável e integrada ao dashboard.
+          </p>
+        </header>
+        <div class="features-grid">
+          <article class="feature">
+            <div class="feature-ico">⚙️</div>
+            <h3>Servidor Express</h3>
+            <p>Rotas amigáveis servindo páginas HTML estáticas com organização clara e código limpo em <code>server.js</code>.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-ico">🎛️</div>
+            <h3>Dashboard SaaS</h3>
+            <p>Painel central com métricas, tabela de projetos, busca, filtros e persistência via <code>localStorage</code>.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-ico">🎨</div>
+            <h3>Identidades Visuais</h3>
+            <p>Cada site comercial tem paleta, tipografia e estilo próprios — do salão de barbeiro à clínica médica.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-ico">📱</div>
+            <h3>Responsivo</h3>
+            <p>Layout fluido em todos os dispositivos, com hover, animações suaves e foco em usabilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODELOS ============ -->
+    <section id="modelos" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Modelos disponíveis</span>
+          <h2>Sites comerciais inclusos</h2>
+          <p>Cada modelo é independente, tem nome próprio, identidade visual própria e botão para voltar ao dashboard.</p>
+        </header>
+        <div class="cards-grid">
+
+          <article class="site-card card-techfix">
+            <div class="site-card-top">
+              <span class="site-tag">Assistência Técnica</span>
+              <span class="site-status">Pronto</span>
+            </div>
+            <h3>TechFix Assistência</h3>
+            <p>Layout técnico com hero, serviços, como funciona, diferenciais e contato direto via WhatsApp.</p>
+            <a href="/assistencia-tecnica" class="btn btn-primary btn-block">Ver site</a>
+          </article>
+
+          <article class="site-card card-primebarber">
+            <div class="site-card-top">
+              <span class="site-tag">Barbearia</span>
+              <span class="site-status">Pronto</span>
+            </div>
+            <h3>Prime Barber</h3>
+            <p>Estilo escuro e elegante com tabela de preços, galeria e agendamento direto pelo WhatsApp.</p>
+            <a href="/barbearia" class="btn btn-primary btn-block">Ver site</a>
+          </article>
+
+          <article class="site-card card-saborexpress">
+            <div class="site-card-top">
+              <span class="site-tag">Restaurante</span>
+              <span class="site-status">Pronto</span>
+            </div>
+            <h3>Sabor Express</h3>
+            <p>Cardápio digital com categorias, pratos em destaque, promoções e pedidos via WhatsApp.</p>
+            <a href="/restaurante" class="btn btn-primary btn-block">Ver site</a>
+          </article>
+
+          <article class="site-card card-urbanstore">
+            <div class="site-card-top">
+              <span class="site-tag">Loja</span>
+              <span class="site-status">Pronto</span>
+            </div>
+            <h3>Urban Store</h3>
+            <p>E-commerce leve com produtos, benefícios, depoimentos e promoção em destaque.</p>
+            <a href="/loja" class="btn btn-primary btn-block">Ver site</a>
+          </article>
+
+          <article class="site-card card-vidaplus">
+            <div class="site-card-top">
+              <span class="site-tag">Clínica</span>
+              <span class="site-status">Pronto</span>
+            </div>
+            <h3>VidaPlus Clínica</h3>
+            <p>Visual clínico com especialidades, profissionais, passo a passo de agendamento e diferenciais.</p>
+            <a href="/clinica" class="btn btn-primary btn-block">Ver site</a>
+          </article>
+
+          <article class="site-card card-dashboard">
+            <div class="site-card-top">
+              <span class="site-tag">Painel</span>
+              <span class="site-status">SaaS</span>
+            </div>
+            <h3>Dashboard Hub</h3>
+            <p>Central de controle com métricas, projetos, status e integração com todos os sites.</p>
+            <a href="/dashboard" class="btn btn-primary btn-block">Abrir Dashboard</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECNOLOGIAS ============ -->
+    <section id="tecnologias" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Stack</span>
+          <h2>Tecnologias usadas</h2>
+          <p>Stack enxuta, sem framework front-end e sem banco de dados — foco em fundamentos sólidos.</p>
+        </header>
+        <div class="tech-grid">
+          <div class="tech"><span class="tech-logo">⬢</span><strong>Node.js</strong><small>Runtime JS no servidor</small></div>
+          <div class="tech"><span class="tech-logo">🚂</span><strong>Express.js</strong><small>Servidor HTTP e rotas</small></div>
+          <div class="tech"><span class="tech-logo">🧩</span><strong>HTML5</strong><small>Estrutura semântica</small></div>
+          <div class="tech"><span class="tech-logo">🎨</span><strong>CSS3</strong><small>Layout, tema e animações</small></div>
+          <div class="tech"><span class="tech-logo">⚡</span><strong>JavaScript</strong><small>Lógica do dashboard</small></div>
+          <div class="tech"><span class="tech-logo">💾</span><strong>localStorage</strong><small>Persistência local</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="section section-alt">
+      <div class="container">
+        <div class="contact-cta">
+          <div>
+            <span class="eyebrow">Contato</span>
+            <h2>Quer um site como esses para o seu negócio?</h2>
+            <p>O DevControl Sites Hub é um portfólio demonstrativo. Cada modelo pode ser adaptado para qualquer
+               segmento com identidade visual sob medida.</p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20vim%20pelo%20DevControl%20Sites%20Hub" target="_blank" rel="noopener" class="btn btn-primary">Falar no WhatsApp</a>
+            <a href="/dashboard" class="btn btn-ghost">Explorar o Dashboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small">DC</span>
+        <span>DevControl Sites Hub</span>
+      </div>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="/">Início</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/assistencia-tecnica">TechFix</a>
+        <a href="/barbearia">Prime Barber</a>
+        <a href="/restaurante">Sabor Express</a>
+        <a href="/loja">Urban Store</a>
+        <a href="/clinica">VidaPlus</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> DevControl Sites Hub — Desenvolvido por João Victor.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sabor Express — cardápio digital com pratos em destaque, promoções e pedidos via WhatsApp." />
+  <title>Sabor Express | DevControl Sites Hub</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="page-site site-sabor">
+
+  <!-- Header -->
+  <header class="site-header site-header-alt">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark brand-mark-sabor">SE</span>
+        <span class="brand-name">Sabor <strong>Express</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação Sabor Express">
+        <a href="#categorias">Cardápio</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="/dashboard" class="btn btn-ghost btn-sm">← Dashboard</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="site-hero site-hero-sabor">
+      <div class="container site-hero-inner">
+        <div>
+          <span class="badge badge-sabor">Restaurante &amp; Delivery</span>
+          <h1>Sabor que <span class="grad-text-warm">chega rápido</span> na sua porta</h1>
+          <p>Cardápio digital com pratos frescos, promoções diárias e entrega em até 40 minutos.
+             Peça pelo WhatsApp sem complicação.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%20no%20Sabor%20Express" target="_blank" rel="noopener" class="btn btn-whatsapp">🛵 Pedir via WhatsApp</a>
+            <a href="#destaques" class="btn btn-ghost">Ver pratos em destaque</a>
+          </div>
+        </div>
+        <div class="site-hero-card site-hero-card-sabor" aria-hidden="true">
+          <div class="sabor-emoji">🍽️</div>
+          <strong>Prato do dia</strong>
+          <small>R$ 19,90 com entrega grátis</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorias -->
+    <section id="categorias" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow eyebrow-sabor">Cardápio</span>
+          <h2>Categorias</h2>
+          <p>Navegue pelas categorias e monte seu pedido pelo WhatsApp.</p>
+        </header>
+        <div class="categories-row">
+          <button class="cat-pill cat-active" data-cat="all">🍔 Todos</button>
+          <button class="cat-pill" data-cat="burger">🍔 Burgers</button>
+          <button class="cat-pill" data-cat="pizza">🍕 Pizzas</button>
+          <button class="cat-pill" data-cat="japonesa">🍣 Japonesa</button>
+          <button class="cat-pill" data-cat="sobremesa">🍰 Sobremesas</button>
+          <button class="cat-pill" data-cat="bebida">🥤 Bebidas</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pratos em destaque -->
+    <section id="destaques" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow eyebrow-sabor">Destaques</span>
+          <h2>Pratos mais pedidos</h2>
+        </header>
+        <div class="cards-grid cards-grid-4" id="menuGrid">
+          <article class="dish-card" data-cat="burger">
+            <div class="dish-emoji">🍔</div>
+            <h3>Smash Duplo</h3>
+            <p>Dois hambúrgueres 150g, cheddar derretido, bacon e molho da casa.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 28,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Smash Duplo">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="pizza">
+            <div class="dish-emoji">🍕</div>
+            <h3>Pizza Marguerita</h3>
+            <p>Molho artesanal, muçarela, tomate, manjericão e azeite. Massa fina.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 39,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Pizza Marguerita">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="japonesa">
+            <div class="dish-emoji">🍣</div>
+            <h3>Combo Sushi 18pç</h3>
+            <p>8 nigiris, 8 hosomaki e 2 temakis. Serve uma pessoa muito bem.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 49,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Combo Sushi 18pç">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="burger">
+            <div class="dish-emoji">🍟</div>
+            <h3>Combo Bacon</h3>
+            <p>Burger 180g, batata rústica com cheddar e bacon + refrigerante lata.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 35,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Combo Bacon">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="sobremesa">
+            <div class="dish-emoji">🍰</div>
+            <h3>Petit Gateau</h3>
+            <p>Bolo quente de chocolate com sorvete de creme e calda de frutas vermelhas.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 19,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Petit Gateau">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="bebida">
+            <div class="dish-emoji">🥤</div>
+            <h3>Suco Natural 500ml</h3>
+            <p>Laranja, abacaxi com hortelã, maracujá ou morango com leite condensado.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 12,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Suco Natural 500ml">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="pizza">
+            <div class="dish-emoji">🍕</div>
+            <h3>Pizza Portuguesa</h3>
+            <p>Presunto, muçarela, ovo, cebola, ervilha e azeitona. Massa tradicional.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 45,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Pizza Portuguesa">Pedir</button></div>
+          </article>
+          <article class="dish-card" data-cat="japonesa">
+            <div class="dish-emoji">🍜</div>
+            <h3>Ramen Tonkotsu</h3>
+            <p>Caldo de porco 12h, noodle artesanal, ovo marinado e chasu de porco.</p>
+            <div class="dish-foot"><span class="dish-price">R$ 42,00</span><button class="btn btn-sm btn-wpp-mini" data-dish="Ramen Tonkotsu">Pedir</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promoções -->
+    <section id="promocoes" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow eyebrow-sabor">Promoções</span>
+          <h2>Ofertas da semana</h2>
+          <p>Válidas apenas para pedidos via WhatsApp. Sujeitas a disponibilidade.</p>
+        </header>
+        <div class="cards-grid cards-grid-3">
+          <article class="promo-card">
+            <span class="promo-tag">-30%</span>
+            <h3>Terça do Burger</h3>
+            <p>Todos os smash burgers com 30% de desconto. Válido para retirada e entrega.</p>
+            <span class="promo-valid">Toda terça-feira</span>
+          </article>
+          <article class="promo-card">
+            <span class="promo-tag">Combo</span>
+            <h3>Casal Sushi</h3>
+            <p>2 combos de 18 peças + 1 refrigerante 1L por apenas R$ 89,00.</p>
+            <span class="promo-valid">Quarta e quinta</span>
+          </article>
+          <article class="promo-card">
+            <span class="promo-tag">Grátis</span>
+            <h3>Entrega Free</h3>
+            <p>Frete grátis em pedidos acima de R$ 50,00 em todo o bairro central.</p>
+            <span class="promo-valid">Todos os dias</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section section-alt">
+      <div class="container">
+        <div class="contact-cta contact-cta-sabor">
+          <div>
+            <span class="eyebrow eyebrow-sabor">Contato</span>
+            <h2>Faça seu pedido agora</h2>
+            <p>Atendimento das 11h às 23h. Entrega em até 40 minutos ou retire no balcão.</p>
+            <ul class="contact-list">
+              <li>📍 Rua do Sabor, 789 — Centro</li>
+              <li>📞 (00) 0000-0000</li>
+              <li>⏰ Ter–Dom, 11h às 23h</li>
+            </ul>
+          </div>
+          <div class="contact-actions">
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%20no%20Sabor%20Express" target="_blank" rel="noopener" class="btn btn-whatsapp">🛵 Pedir agora</a>
+            <a href="/dashboard" class="btn btn-ghost">← Voltar ao Dashboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small brand-mark-sabor">SE</span>
+        <span>Sabor Express — projeto fictício do DevControl Sites Hub</span>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Sabor Express · DevControl Sites Hub · João Victor</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

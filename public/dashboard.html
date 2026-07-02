@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard central do DevControl Sites Hub — gerencie projetos, métricas e sites comerciais." />
+  <title>Dashboard | DevControl Sites Hub</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="page-dashboard">
+
+  <!-- ============ LAYOUT DASHBOARD ============ -->
+  <div class="dash-layout">
+
+    <!-- Sidebar -->
+    <aside class="dash-sidebar" id="dashSidebar">
+      <div class="dash-brand">
+        <span class="brand-mark">DC</span>
+        <span class="dash-brand-name">DevControl <strong>Hub</strong></span>
+      </div>
+
+      <nav class="dash-nav" aria-label="Menu do dashboard">
+        <a href="/dashboard" class="dash-nav-link active">📊 Visão geral</a>
+        <a href="/" class="dash-nav-link">🏠 Voltar ao site</a>
+
+        <div class="dash-nav-group">
+          <span class="dash-nav-title">Sites comerciais</span>
+          <a href="/assistencia-tecnica" class="dash-nav-link">🔧 TechFix</a>
+          <a href="/barbearia" class="dash-nav-link">✂️ Prime Barber</a>
+          <a href="/restaurante" class="dash-nav-link">🍽️ Sabor Express</a>
+          <a href="/loja" class="dash-nav-link">🛍️ Urban Store</a>
+          <a href="/clinica" class="dash-nav-link">🏥 VidaPlus</a>
+        </div>
+      </nav>
+
+      <button class="btn btn-ghost btn-sm btn-block" id="resetDataBtn">↺ Resetar dados</button>
+    </aside>
+
+    <!-- Conteúdo -->
+    <div class="dash-content">
+
+      <!-- Topbar -->
+      <header class="dash-topbar">
+        <button class="dash-burger" id="dashBurger" aria-label="Abrir menu">☰</button>
+        <div class="dash-topbar-title">
+          <h1>Visão geral</h1>
+          <p>Bem-vindo ao painel de controle do DevControl Sites Hub</p>
+        </div>
+        <div class="dash-topbar-actions">
+          <span class="dash-chip" id="liveClock">--:--</span>
+          <a href="/" class="btn btn-ghost btn-sm">Ver site</a>
+        </div>
+      </header>
+
+      <main class="dash-main">
+
+        <!-- Métricas -->
+        <section class="dash-metrics" aria-label="Métricas">
+          <div class="metric-card">
+            <div class="metric-ico">🌐</div>
+            <div class="metric-body">
+              <span class="metric-label">Total de sites</span>
+              <strong class="metric-value" id="metricTotal">0</strong>
+              <small class="metric-foot">modelos no portfólio</small>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-ico">✅</div>
+            <div class="metric-body">
+              <span class="metric-label">Projetos ativos</span>
+              <strong class="metric-value" id="metricActive">0</strong>
+              <small class="metric-foot">em andamento</small>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-ico">⏳</div>
+            <div class="metric-body">
+              <span class="metric-label">Orçamentos pendentes</span>
+              <strong class="metric-value" id="metricPending">0</strong>
+              <small class="metric-foot">aguardando aprovação</small>
+            </div>
+          </div>
+
+          <div class="metric-card metric-card-accent">
+            <div class="metric-ico">💰</div>
+            <div class="metric-body">
+              <span class="metric-label">Valor estimado</span>
+              <strong class="metric-value" id="metricValue">R$ 0</strong>
+              <small class="metric-foot">portfólio completo</small>
+            </div>
+          </div>
+        </section>
+
+        <!-- Barra de ações da tabela -->
+        <section class="dash-panel">
+          <div class="dash-panel-head">
+            <div>
+              <h2>Projetos</h2>
+              <p>Gerencie os sites comerciais do portfólio.</p>
+            </div>
+            <div class="dash-panel-tools">
+              <input type="search" id="searchInput" class="dash-input" placeholder="🔎 Buscar por projeto..." />
+              <select id="statusFilter" class="dash-input">
+                <option value="all">Todos os status</option>
+                <option value="ativo">Ativo</option>
+                <option value="pendente">Pendente</option>
+                <option value="concluido">Concluído</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="dash-table-wrap">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Projeto</th>
+                  <th>Categoria</th>
+                  <th>Status</th>
+                  <th>Valor</th>
+                  <th class="th-actions">Ações</th>
+                </tr>
+              </thead>
+              <tbody id="projectsTableBody">
+                <!-- renderizado via JS -->
+              </tbody>
+            </table>
+            <p class="dash-empty" id="dashEmpty" hidden>Nenhum projeto encontrado com os filtros atuais.</p>
+          </div>
+        </section>
+
+        <!-- Atalhos -->
+        <section class="dash-panel">
+          <div class="dash-panel-head">
+            <div>
+              <h2>Atalhos rápidos</h2>
+              <p>Abra qualquer site comercial direto daqui.</p>
+            </div>
+          </div>
+          <div class="dash-shortcuts" id="dashShortcuts">
+            <!-- renderizado via JS -->
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="dashToast" role="status" aria-live="polite"></div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
